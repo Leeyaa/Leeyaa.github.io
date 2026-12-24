@@ -1,0 +1,17 @@
+scheme: Mist
+darkmode: false
+menu:
+  home: / || fa fa-home
+  categories: /categories/ || fa fa-layer-group
+  archives: /archives/ || fa fa-archive
+  about: /about/ || fa fa-user
+sidebar:
+  position: right
+  display: post
+avatar:
+  url: /images/avatar.png
+  rounded: true
+vendors:
+  internal: local
+  fontawesome: /lib/font-awesome/css/all.min.css
+  animate_css: /lib/animate.css/animate.min.css
