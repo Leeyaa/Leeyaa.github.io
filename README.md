@@ -1,6 +1,6 @@
 # LIN
 
-[博客](https://leeyaa.github.io/) 使用 Hexo 8 和 NexT Mist。源码分支为 `backup`，`master` 保留迁移前的静态页面。
+[博客](https://leeyaa.github.io/) 使用 Hexo 8 和 NexT Mist。源码分支为 `main`，迁移前的静态页面保存在标签 [legacy-site-2022-06-11](https://github.com/Leeyaa/Leeyaa.github.io/tree/legacy-site-2022-06-11) 中。
 
 ## 本地写作
 
@@ -13,4 +13,4 @@
 
 ## 发布
 
-检查 `git status` 和 `git diff`，只提交希望公开的改动，推送到 `backup`。GitHub Actions 会构建和检查站点，再发布到 GitHub Pages。不要提交本机凭据、依赖目录或生成目录。
+检查 `git status` 和 `git diff`，只提交希望公开的改动，推送到 `main`。GitHub Actions 会构建和检查站点，再发布到 GitHub Pages。不要提交本机凭据、依赖目录或生成目录。
